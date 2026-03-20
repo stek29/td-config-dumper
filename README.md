@@ -50,6 +50,16 @@ go run ./cmd/getconfig \
   -debug
 ```
 
+Unauthenticated probe for `help.getNearestDc`, `help.getCountriesList`,
+`help.getDeepLinkInfo`, and `langpack.getLanguages`:
+
+```bash
+go run ./cmd/probeunauth \
+  -addr 149.154.167.50:443 \
+  -dc 2 \
+  -public-keys keys/telegram-prod.crt
+```
+
 ## Dahl Telega
 
 First list the currently advertised [Dahl Telega](https://telega.me) DC addresses:
@@ -75,9 +85,17 @@ go run ./cmd/getconfig \
   -public-keys keys/dahl-telega.crt
 ```
 
+You can run the same unauthenticated probe against Dahl Telega:
+
+```bash
+go run ./cmd/probeunauth \
+  -addr 130.49.152.41:443 \
+  -dc 2 \
+  -public-keys keys/dahl-telega.crt
+```
+
 ## References
 
 - Awesome [GoTD library](https://github.com/gotd/td) which made this possible
 - Bruhcollective for [finding the Public Key](https://t.me/bruhcollective/873)
 - Some random chats I don't remember for showing the URL for the `dc-proxy` endpoint
-
