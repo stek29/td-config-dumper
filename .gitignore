@@ -1,0 +1,9 @@
+.env
+
+# Go build/test artifacts
+*.test
+*.out
+coverage.out
+
+# OS/editor noise
+.DS_Store
